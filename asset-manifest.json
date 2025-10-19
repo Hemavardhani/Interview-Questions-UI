@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Interview-Questions-UI/static/css/main.e6c13ad2.css",
+    "main.js": "/Interview-Questions-UI/static/js/main.4ff6aabd.js",
+    "static/js/453.d7446e4a.chunk.js": "/Interview-Questions-UI/static/js/453.d7446e4a.chunk.js",
+    "index.html": "/Interview-Questions-UI/index.html",
+    "main.e6c13ad2.css.map": "/Interview-Questions-UI/static/css/main.e6c13ad2.css.map",
+    "main.4ff6aabd.js.map": "/Interview-Questions-UI/static/js/main.4ff6aabd.js.map",
+    "453.d7446e4a.chunk.js.map": "/Interview-Questions-UI/static/js/453.d7446e4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.4ff6aabd.js"
+  ]
+}
